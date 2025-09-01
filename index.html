@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Invitación — Sobre 3D</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Invitación que pediste</h1>
+  <p class="subtitle">Haz clic o toca el sobre para abrir la tarjeta ✨</p>
+
+  <div class="stage">
+    <div class="envelope" id="envelope">
+      <div class="card">
+        <h2>INVITACIÓN</h2>
+        <p><strong>Bday</strong></p>
+        <p>Vení que ya te hice tu tarjeta</p>
+        <p><strong>Fecha:</strong> 04 Septiembre 2025</p>
+        <p><strong>Hora:</strong> 18h00 o 19h00</p>
+        <p><strong>Lugar:</strong> Parque de la Tête d’Or o en los muelles del Rhone, al lado del Plouf.</p>
+        <small>Depende si llueve. Aún se está decidiendo.</small>
+      </div>
+      <div class="flap"></div>
+      <div class="side-left"></div>
+      <div class="side-right"></div>
+      <div class="base"></div>
+    </div>
+  </div>
+
+  <button onclick="setOpen(true)">Abrir</button>
+  <button onclick="setOpen(false)">Cerrar</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
